@@ -1,0 +1,10 @@
+{% extends 'he/base.html' %}
+{% block title %}יועץ{% endblock %}
+{% block content %}
+  <h2>המלצות יועץ</h2>
+  <ul>
+  {% for s in suggestions %}
+    <li><strong>{{ s.title }}</strong>: {{ s.text }}</li>
+  {% endfor %}
+  </ul>
+{% endblock %}

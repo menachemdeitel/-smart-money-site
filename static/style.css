@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; max-width: 900px; margin: 20px auto; padding: 10px; }
+header { margin-bottom: 20px; }
+nav a { margin-right: 10px; }
+.flash { background: #ffd; padding: 8px; margin-bottom: 10px; border: 1px solid #dda; }

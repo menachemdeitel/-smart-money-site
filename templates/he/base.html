@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>{% block title %}אפליקציה{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>{% block header %}דמו יועץ השקעות{% endblock %}</h1>
+    <nav>
+      <a href="{{ url_for('main.index') }}">בית</a>
+      <a href="{{ url_for('main.advisor') }}">יועץ</a>
+      <a href="{{ url_for('main.game') }}">משחק</a>
+      <a href="{{ url_for('main.budget') }}">תקציבים</a>
+      {% if user %}
+        <span>שלום {{ user.username }}</span> | <a href="{{ url_for('main.logout') }}">התנתק</a>
+      {% else %}
+        <a href="{{ url_for('main.login') }}">התחבר</a>
+        <a href="{{ url_for('main.register') }}">הרשם</a>
+      {% endif %}
+    </nav>
+  </header>
+  {% with messages = get_flashed_messages() %}
+    {% if messages %}
+      <div class="flash">
+        {% for m in messages %} <div>{{ m }}</div> {% endfor %}
+      </div>
+    {% endif %}
+  {% endwith %}
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

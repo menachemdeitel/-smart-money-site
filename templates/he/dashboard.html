@@ -1,0 +1,6 @@
+{% extends 'he/base.html' %}
+{% block title %}דשבורד{% endblock %}
+{% block content %}
+  <h2>ברוך הבא{{ ' ' + user.username if user else '' }}</h2>
+  <p>השתמש בתפריט כדי לגשת לתקציבים, היועץ או המשחק.</p>
+{% endblock %}

@@ -1,0 +1,9 @@
+{% extends 'en/base.html' %}
+{% block title %}Verify 2FA{% endblock %}
+{% block content %}
+<h2>Enter 2FA code</h2>
+<form method="post">
+  <label>Code <input name="code"></label><br>
+  <button type="submit">Verify</button>
+</form>
+{% endblock %}

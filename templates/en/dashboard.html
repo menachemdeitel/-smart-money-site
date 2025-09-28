@@ -1,0 +1,6 @@
+{% extends 'en/base.html' %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+  <h2>Welcome{{ ' ' + user.username if user else '' }}</h2>
+  <p>Use the navigator to explore features: budgets, advisor suggestions, and the investment game.</p>
+{% endblock %}

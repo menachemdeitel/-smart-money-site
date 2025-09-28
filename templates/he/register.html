@@ -1,0 +1,11 @@
+{% extends 'he/base.html' %}
+{% block title %}רישום{% endblock %}
+{% block content %}
+<h2>הרשמה</h2>
+<form method="post">
+  <label>שם משתמש <input name="username"></label><br>
+  <label>אימייל <input name="email"></label><br>
+  <label>ססמה <input type="password" name="password"></label><br>
+  <button type="submit">הרשם</button>
+</form>
+{% endblock %}

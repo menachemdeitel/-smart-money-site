@@ -1,0 +1,8 @@
+{% extends 'en/base.html' %}
+{% block title %}2FA Setup{% endblock %}
+{% block content %}
+<h2>Two-factor setup</h2>
+<p>Secret: {{ secret }}</p>
+<p>URI (paste into authenticator): {{ uri }}</p>
+<form method="post"><button type="submit">Enable 2FA</button></form>
+{% endblock %}

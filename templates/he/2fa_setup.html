@@ -1,0 +1,8 @@
+{% extends 'he/base.html' %}
+{% block title %}הגדרת 2FA{% endblock %}
+{% block content %}
+<h2>הגדרת אימות דו-שלבי</h2>
+<p>Secret: {{ secret }}</p>
+<p>URI (הדבק ב-app של Authenticator): {{ uri }}</p>
+<form method="post"><button type="submit">הפעל 2FA</button></form>
+{% endblock %}

@@ -1,0 +1,9 @@
+{% extends 'he/base.html' %}
+{% block title %}אימות 2FA{% endblock %}
+{% block content %}
+<h2>הזן קוד 2FA</h2>
+<form method="post">
+  <label>קוד <input name="code"></label><br>
+  <button type="submit">אמת</button>
+</form>
+{% endblock %}
